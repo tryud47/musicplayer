@@ -42,6 +42,12 @@ jobs:
             --add-binary "libvlc.dll;." `
             --add-binary "libvlccore.dll;." `
             --add-data "plugins;plugins" `
+            --hidden-import "PyQt6" `
+            --hidden-import "PyQt6.QtWidgets" `
+            --hidden-import "PyQt6.QtCore" `
+            --hidden-import "PyQt6.QtGui" `
+            --collect-all "PyQt6" `
+            --collect-all "vlc" `
             main.py
         shell: powershell
 
